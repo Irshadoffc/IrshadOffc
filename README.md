@@ -15,7 +15,7 @@
 ## About Me
 
 - Full-stack developer from **Lahore, Pakistan**, with **2+ years of experience** building web applications with Laravel and PHP
-- Co-founder & COO at **[Code Talks](https://codetalks.co)** - a software house building products for local and international clients
+- Co-founder & COO at **[Code Talks](https://codetalks.co)** - a company building products for local and international clients
 - Team Lead at **Meemza Group**, looking after their e-commerce platform and internal systems
 - I mostly build business systems: **ERPs, e-commerce platforms and management systems** that real companies run on every day
 - BS Information Technology, **University of the Punjab** (2021–2025) - CGPA 3.42/4.00
