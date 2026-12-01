@@ -15,10 +15,10 @@
 ## About Me
 
 - Full-stack developer from **Lahore, Pakistan**, with **2+ years of experience** building web applications with Laravel and PHP
-- Co-founder & COO at **[Code Talks](https://codetalks.co)** — a software house building products for local and international clients
+- Co-founder & COO at **[Code Talks](https://codetalks.co)** - a software house building products for local and international clients
 - Team Lead at **Meemza Group**, looking after their e-commerce platform and internal systems
 - I mostly build business systems: **ERPs, e-commerce platforms and management systems** that real companies run on every day
-- BS Information Technology, **University of the Punjab** (2021–2025) — CGPA 3.42/4.00
+- BS Information Technology, **University of the Punjab** (2021–2025) - CGPA 3.42/4.00
 
 ---
 
@@ -55,8 +55,8 @@
 
 | Project | What it is | Built with |
 |---|---|---|
-| **Manuta ERP** | Accounting & business management system — invoicing, inventory, roles & permissions | Laravel, MySQL, Vue.js |
-| **Meemza Online** | E-commerce store for a chemicals brand — orders, billing & inventory | Laravel, Livewire, MySQL |
+| **Manuta ERP** | Accounting & business management system - invoicing, inventory, roles & permissions | Laravel, MySQL, Vue.js |
+| **Meemza Online** | E-commerce store for a chemicals brand - orders, billing & inventory | Laravel, Livewire, MySQL |
 | **Hospital Management System** | Patients, billing & inventory modules | Laravel, PHP, MySQL |
 | **Gold Management System** | Inventory, sales & accounts for a gold business | PHP, MySQL |
 | **Project Management System** | Tasks, teams & project tracking | Laravel, MySQL |
@@ -64,7 +64,7 @@
 | **Case Management System** | Multi-role case records & workflow system | PHP, MySQL |
 | **Code Talks Website** | Company website & client projects | Laravel, Tailwind CSS |
 
-Most of my client work lives in private repositories — I'm happy to walk through any of it on request.
+Most of my client work lives in private repositories - I'm happy to walk through any of it on request.
 
 ---
 
@@ -91,6 +91,6 @@ Most of my client work lives in private repositories — I'm happy to walk throu
 
 <div align="center">
 
-*Open to full-time roles and freelance projects — if you're building something with Laravel, let's talk.*
+*Open to full-time roles and freelance projects - if you're building something with Laravel, let's talk.*
 
 </div>
