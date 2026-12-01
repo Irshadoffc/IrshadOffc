@@ -72,8 +72,8 @@ Most of my client work lives in private repositories — I'm happy to walk throu
 
 <div align="center">
 
-![Irshad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Irshadoffc&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Irshadoffc&layout=compact&theme=tokyonight&hide_border=true)
+![Irshad's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Irshadoffc&theme=tokyonight)
+![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Irshadoffc&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Irshadoffc&theme=tokyonight&hide_border=true)
 
