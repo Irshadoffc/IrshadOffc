@@ -29,5 +29,6 @@ BS Information Technology, University of the Punjab (2021–2025). CGPA 3.42/4.0
 ## Get in touch
 
 - Email: irshadoffc@gmail.com
+- Work email: irshadoffc@codetalks.co
 - LinkedIn: [linkedin.com/in/irshadoffc](https://www.linkedin.com/in/irshadoffc)
 - Website: [codetalks.co](https://codetalks.co)
