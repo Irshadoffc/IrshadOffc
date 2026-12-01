@@ -15,6 +15,8 @@ I'm co-founder and COO at [Code Talks](https://codetalks.co), and I work as a te
 - **Manuta ERP** — accounting and business management system: invoicing, inventory, roles and permissions
 - **Meemza Online** — e-commerce store for a chemicals brand: orders, billing and inventory
 - **Hospital Management System** — patients, billing and inventory modules
+- **Gold Management System** — inventory, sales and accounts management for a gold business
+- **Project Management System** — tasks, teams and project tracking
 - **School and Case Management Systems** — multi-role admin systems for records, finance and staff
 - **Code Talks** — our company website and client projects, built with Laravel
 
